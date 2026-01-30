@@ -1,0 +1,6 @@
+serverpod:
+  project: pulse
+  modules:
+    - serverpod
+  serialization:
+    path: lib/src/models

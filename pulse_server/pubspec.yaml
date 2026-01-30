@@ -1,0 +1,19 @@
+name: pulse_server
+version: 1.0.0
+description: Serverpod backend for Pulse knowledge graph system
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  serverpod: ^1.2.0
+  serverpod_postgres: ^1.2.0
+  serverpod_serialization: ^1.2.0
+  http: ^1.1.0
+  postgres: ^2.6.0
+  vector_math: ^2.1.4
+  intl: ^0.18.0
+
+dev_dependencies:
+  serverpod_cli: ^1.2.0
+  lints: ^2.1.0
